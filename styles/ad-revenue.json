@@ -1,0 +1,73 @@
+{
+  "name": "ai-blogger-ad-revenue",
+  "description": "复刻参考封面：暖色室内虚化背景、白描边贴纸人物、顶部两行标题（第一行星黄、第二行白色）压头顶、左右黑底黄字胶囊标签、底部白色粗体副标题",
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "margin": 45,
+    "dpr": 2
+  },
+  "shade": {
+    "top": "linear-gradient(180deg,rgba(0,0,0,.12) 0,rgba(0,0,0,0) 20%)",
+    "bottom": "linear-gradient(0deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.34) 9%,rgba(0,0,0,0) 23%)"
+  },
+  "person": {
+    "headTop": 0.2,
+    "scale": 1.0,
+    "position": "center",
+    "offsetX": 0,
+    "enableCutout": true,
+    "textBehindHead": true,
+    "outline": {
+      "color": "#FFFFFF",
+      "width": 11,
+      "shadowOpacity": 0.45,
+      "shadowBlur": 16,
+      "shadowOffsetY": 10
+    }
+  },
+  "main": {
+    "font": "YSBTH.ttf",
+    "color": "#FDFFA7",
+    "strokeColor": "#2A1D0E",
+    "strokeWidthEm": 0.048,
+    "shadow": "0 5px 0 rgba(40,28,10,.6),0 12px 28px rgba(0,0,0,.6)",
+    "maxSize1": 200,
+    "maxSize2": 165,
+    "minSize": 120,
+    "lineGapEm": -0.04,
+    "top2": 6,
+    "align": [
+      "L",
+      "R"
+    ],
+    "letterSpacing": ".01em",
+    "keywordColor": "#FFFFFF",
+    "italic": false
+  },
+  "sub": {
+    "font": "PMZD.ttf",
+    "color": "#FFFFFF",
+    "strokeColor": "#17130D",
+    "strokeWidthEm": 0.05,
+    "shadow": "0 5px 0 rgba(0,0,0,.5),0 12px 30px rgba(0,0,0,.6)",
+    "maxSize": 150,
+    "minSize": 105,
+    "bottom": 130,
+    "align": "center",
+    "letterSpacing": ".02em",
+    "pillBg": null
+  },
+  "tag": {
+    "font": "PMZD.ttf",
+    "size": 66,
+    "darkBg": "#17130D",
+    "darkColor": "#FDFFA7",
+    "accentBg": "#FDFFA7",
+    "accentColor": "#17130D",
+    "accentBorder": "#17130D"
+  },
+  "effect": {
+    "color": "#FF3B30"
+  }
+}
