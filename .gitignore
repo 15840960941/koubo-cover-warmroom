@@ -1,2 +1,5 @@
 models/u2net.onnx
 *.part
+
+__pycache__/
+*.pyc
